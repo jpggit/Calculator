@@ -9,6 +9,8 @@ function clearDisplay() {
 }
 
 function calculate() {
+
+
     const input = display.value;
 
     //match input with regex .match() for number operator number
@@ -27,12 +29,12 @@ function calculate() {
     let result;
         if (operator === '+') {
             result = input1 + input2;
-        } else if (operator === '') {
+        } else if (operator === '-') {
             result = input1 - input2;
         } else if (operator === '*') {
             result = input1 * input2;
         } else if (operator === '/') {
-            input1 / input2;
+            result = input1 / input2;
         } else {
             result = "Error";
         }
